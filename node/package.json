@@ -1,0 +1,46 @@
+{
+  "name": "@carry-acc/sdk",
+  "version": "1.1.0",
+  "description": "Zero-dependency Node.js SDK for the Carry Acc Open API v1 (Balance, SMM Services & Orders, Proxy Services & Orders, and HMAC-SHA256 Webhooks).",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "carry-acc",
+    "smm",
+    "proxy",
+    "residential-proxy",
+    "isp-proxy",
+    "sdk",
+    "webhooks",
+    "hmac-sha256",
+    "openapi"
+  ],
+  "author": "Carry Acc <support@carry-acc.cloud>",
+  "license": "MIT",
+  "homepage": "https://carry-acc.cloud/api-docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/carry-acc/carry-acc-sdk.git",
+    "directory": "node"
+  },
+  "bugs": {
+    "url": "https://carry-acc.cloud/api-docs"
+  }
+}
